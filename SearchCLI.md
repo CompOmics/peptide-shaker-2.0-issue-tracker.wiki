@@ -24,6 +24,8 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 -spectrum_files         Spectrum files (mgf format), comma separated list or an entire folder.
                         Example: "c:\file1.mgf, c:\file2.mgf". (See also MGF Splitting below.)
 
+-fasta_file             The complete path to the FASTA file.
+
 -output_folder          The output folder, example: "c:\output_folder".
 
 -id_params              The identification parameters file (.par). 
