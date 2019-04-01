@@ -34,7 +34,9 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 **Mandatory parameters**
 
 ```
--experiment                Specifies the experiment name.
+-reference                 The reference of the project.
+
+-fasta_file                The complete path to the FASTA file.
 
 -sample                    Specifies the sample name.
 
@@ -81,7 +83,7 @@ PeptideShakerCLI example where _X_, _Y_ and _Z_ have to be replaced by the actua
 
 ```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI 
--experiment myExperiment -sample mySample -replicate 1 
+-reference myReference -fasta_file "C:\my folder\my_data.fasta"
 -identification_files "C:\my folder" -spectrum_files "C:\my folder" 
 -id_params "C:\my folder\my_search_params.par" 
 -out "C:\my folder\myCpsFile.cpsx"
@@ -129,6 +131,8 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
 
 
 
+-report_prefix             Prefix added to the report file name.
+
 -documentation             Comma separated list of types of report documentation to export. 
                            0: Certificate of Analysis, 
                            1: Default Hierarchical Report, 
@@ -143,6 +147,9 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
                            10: Default Protein Report with non-validated matches, 
                            11: Extended PSM Report, 
                            12-n: Your own custom reports.
+                           
+-gzip                      Indicates whether the report should be compressed.
+                           0: no, 1: yes, default is 0.
 ```
 
 To add custom reports see Export > Identification Features > Reports in PeptideShaker.
@@ -153,7 +160,7 @@ ReportCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual versi
 
 ```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI 
--in "C:\my folder\myCpsFile.cpsx" -out_reports "C:\my folder" -reports "0, 3"
+-in "C:\my folder\myCpsFile.cpsx" -out_reports "C:\my folder" -reports "0, 3" -report_prefix "my_" -gzip 0
 ```
 
 [Go to top of page](#peptideshakercli)
@@ -265,6 +272,12 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
 -inclusion_list_rt_window  Retention time window for the inclusion list export (in seconds).
 ```
 
+**Optional proteoforms parameters**
+
+```
+-proteoforms_file      Output file for the proteoforms. (Existing file will be overwritten.)
+```
+
 **FollowUpCLI Example**
 
 FollowUpCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual version of PeptideShaker and _my folder_ by the folder containing the desired files:
@@ -291,6 +304,9 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 -in                        PeptideShaker project (.cpsx file)
 
 -output_file               Output file.
+
+-gzip                      Indicates whether the mzIdentML file should be compressed.
+                           0: no, 1: yes, default is 0
 
 -contact_first_name        Contact first name.
 
