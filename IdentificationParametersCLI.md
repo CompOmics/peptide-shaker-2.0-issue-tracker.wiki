@@ -18,6 +18,7 @@ Note that most of the advanced settings and algorithm specific parameters listed
     * [Protein Inference](#protein-inference)
     * [Validation Levels](#validation-levels)
     * [Fraction Analysis](#fraction-analysis)
+    * [Database Processing](#database-processing)
   * [Algorithm specific parameters](#general-parameters)
     * [XTandem advanced parameters](#xtandem-advanced-parameters)
     * [MS-GF advanced parameters](#ms-gf-advanced-parameters)
@@ -247,6 +248,20 @@ The following parameters allow controlling the identification workflow in detail
 ```
 -protein_fraction_mw_confidence
                           Minimum confidence required for a protein in the fraction MW plot (default 95%: '95.0').
+
+```
+
+## Database Processing ##
+
+```
+-fasta_target_decoy       FASTA file should be processed as target-decoy. 1: true, 0: false, default is '1'.
+
+-fasta_decoy_tag          The flag for decoy proteins in the accession. Default is '-REVERSED'.
+
+-fasta_decoy_type         Decoy type. 0: prefix, 1: suffix, default is '1'.
+
+-fasta_decoy_file_tag     The tag added after adding decoy sequences to a FASTA file. Default is 
+                          '_concatenated_target_decoy'.
 
 ```
 
