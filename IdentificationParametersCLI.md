@@ -315,7 +315,7 @@ The following parameters allow controlling specific identification algorithms sp
 -xtandem_refine_p_mut     X!Tandem 'refine, point mutations' option.
                           1: true, 0: false, default is '0'.
 
--xtandem_refine_snaps     X!Tandem 'refine, saps' option.
+-xtandem_refine_snaps     X!Tandem 'refine, sNAps' option.
                           1: true, 0: false, default is '1'.
 
 -xtandem_refine_spec_synt X!Tandem 'refine, spectrum synthesis' option.
