@@ -97,6 +97,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
                           every enzyme in the same order as comma separated list with quotes, e.g. "0, 1"
 
 -mc                       Number of allowed missed cleavages, default is '2'.
+                          If more than one enzyme was used, please provide the missed cleavages for every enzyme in the same order as comma separated list with quotes, e.g. "2, 1".
 
 -fixed_mods               Fixed modifications as comma separated list,
                           e.g., "Oxidation of M, Phosphorylation of S"
@@ -217,18 +218,24 @@ The following parameters allow controlling the identification workflow in detail
 ```
 -simplify_groups          Simplify protein groups.
                           1: true, 0: false, default is '1'.
+                          
+-simplify_evidence        Simplify protein groups based on the UniProt protein evidence.
+                          1: true, 0: false, default is '1'.
+
+-simplify_confidence      Simplify protein groups based on the peptide confidence.
+                          1: true, 0: false, default is '1'.
+
+-simplify_confidence_threshold      
+                          Peptide confidence threshold below which a peptide is considered absent, default is 0.05.
 
 -simplify_enzymaticity    Simplify protein groups based on the peptide enzymaticity.
                           1: true, 0: false, default is '1'.
 
--simplify_evidence        Simplify protein groups based on the UniProt protein evidence.
-                          1: true, 0: false, default is '1'.
-
--simplify_uncharacterized Simplify protein groups based on the protein characterization.
-                          1: true, 0: false, default is '1'.
-
 -simplify_variant         Simplify protein groups based on the variant matching
-                          1: yes, 0: no, default is '1'.
+                          1: true, 0: false, default is '1'.
+
+-pi_modifications         Account for modifications when mapping peptides to proteins.
+                          1: true, 0: false, default is '1'.
 
 ```
 
@@ -278,7 +285,7 @@ The following parameters allow controlling specific identification algorithms sp
 
 -xtandem_min_frag_mz      X!Tandem 'spectrum, minimum fragment mz' option, default is '200'.
 
--xtandem_min_peaks        X!Tandem 'spectrum, minimum peaks' option, default is '15'.
+-xtandem_min_peaks        X!Tandem 'spectrum, minimum peaks' option, default is '5'.
 
 -xtandem_noise_suppr      X!Tandem 'spectrum, use noise suppression' option.
                           1: true, 0: false, default is '0'.
@@ -297,6 +304,8 @@ The following parameters allow controlling specific identification algorithms sp
 
 -xtandem_stp_bias         X!Tandem 'protein, stP bias' option.
                           1: true, 0: false, default is '0'.
+
+-xtandem_ptm_complexity   X!Tandem 'protein, ptm complexity' option, default is '6.0'.
 
 -xtandem_refine           X!Tandem 'refine' option.
                           1: true, 0: false, default is '1'.
@@ -326,12 +335,16 @@ The following parameters allow controlling specific identification algorithms sp
 -xtandem_output_results   X!Tandem 'output, results' option (all|valid|stochastic), default is 'all'.
 
 -xtandem_output_proteins  X!Tandem 'output, proteins' option.
-                          1: true, 0: false, default is '0'.
+                          1: true, 0: false, default is '1'.
 
 -xtandem_output_sequences X!Tandem 'output, sequences' option.
                           1: true, 0: false, default is '0'.
 
 -xtandem_output_spectra   X!Tandem 'output, spectra' option.
+                          1: true, 0: false, default is '1'.
+
+-xtandem_output_histograms   
+                          X!Tandem 'output, histograms' option.
                           1: true, 0: false, default is '0'.
 
 -xtandem_skyline_path     X!Tandem 'spectrum, skyline path' option.
@@ -340,7 +353,7 @@ The following parameters allow controlling specific identification algorithms sp
 ## MyriMatch advanced parameters ##
 
 ```
--myrimatch_min_pep_length MyriMatch minumum peptide length, default is '8'.
+-myrimatch_min_pep_length MyriMatch minumum peptide length, default is '6'.
 
 -myrimatch_max_pep_length MyriMatch maximum peptide length, default is '30'.
 
@@ -380,6 +393,9 @@ The following parameters allow controlling specific identification algorithms sp
 -myrimatch_num_batches    MyriMatch number of batches option, default is '50'.
 
 -myrimatch_max_peak       MyriMatch max peak count option, default is '100'.
+
+-myrimatch_output         MyriMatch output format option, mzIdentML or pepXML, default is 'mzIdentML'.
+
 ```
 
 ## MS Amanda advanced parameters ##
