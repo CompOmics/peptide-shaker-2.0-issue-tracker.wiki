@@ -628,7 +628,6 @@ The following parameters allow controlling specific identification algorithms sp
                           2: 0, +1, +2
                           3: 0, +1, +2, +3
                           4: -8, -4, 0, +4, +8
-                          5: -1, 0, +1, +2, +3
                           Default is '3'.
 
 -comet_min_prec_mass      Comet minimum precursor mass, default is '0.0'.
@@ -652,10 +651,6 @@ The following parameters allow controlling specific identification algorithms sp
 ## Tide advanced parameters ##
 
 ```
--tide_num_ptms            Tide max number of PTMs per peptide, default is no limit.
-
--tide_num_ptms_per_type   Tide max number of PTMs of each type per peptide, default is '2'.
-
 -tide_min_pep_length      Tide minumum peptide length, default is '8'.
 
 -tide_max_pep_length      Tide maximum peptide length, default is '30'.
@@ -664,33 +659,34 @@ The following parameters allow controlling specific identification algorithms sp
 
 -tide_max_prec_mass       Tide maximum precursor mass, default is '7200.0'.
 
--tide_decoy_format        Tide decoy fomat (none|shuffle|peptide-reverse|protein-reverse), default is 'none'.
-
--tide_keep_terminals      Tide keep terminal amino acids when creating decoys (N|C|NC|none), default is 'NC'.
-
--tide_dedoy_seed          Tide decoy seed, default is '1'.
-
--tide_output_folder       Tide output folder (relative to the Tide working folder), default is 'crux-output'.
-
--tide_print_peptides      Tide print peptides.
-                          1: true, 0: false, default is '0'.
-
--tide_verbosity           Tide progress display verbosity (0|10|20|30|40|50|60), default is '30'.
-
 -tide_monoisotopic        Tide monoisotopic precursor.
                           1: true, 0: false, default is '1'.
 
 -tide_clip_n_term         Tide clip n term methionine.
                           1: true, 0: false, default is '0'.
 
+-tide_num_ptms            Tide max number of PTMs per peptide, default is no limit.
+
+-tide_num_ptms_per_type   Tide max number of PTMs of each type per peptide, default is '2'.
+
 -tide_digestion_type      Tide digetion type (full-digest or partial-digest), default is 'full-digest'.
 
--tide_compute_sp          Tide compute sp score.
+-tide_print_peptides      Tide print peptides.
                           1: true, 0: false, default is '0'.
 
--tide_max_psms            Tide maximum number of spectrum matches spectrum, default is '10'.
+-tide_decoy_format        Tide decoy fomat (none|shuffle|peptide-reverse|protein-reverse), default is 'none'.
+
+-tide_keep_terminals      Tide keep terminal amino acids when creating decoys (N|C|NC|none), default is 'NC'.
+
+-tide_dedoy_seed          Tide decoy seed, default is '1'.
+
+-tide_remove_temp         Tide remove temp folders when the search is done.
+                          1: true, 0: false, default is '1'.
 
 -tide_compute_p           Tide compute exact p-values.
+                          1: true, 0: false, default is '0'.
+
+-tide_compute_sp          Tide compute sp score.
                           1: true, 0: false, default is '0'.
 
 -tide_min_spectrum_mz     Tide minimum spectrum mz, default is '0.0'.
@@ -706,8 +702,6 @@ The following parameters allow controlling specific identification algorithms sp
 
 -tide_remove_prec_tol     Tide remove precursor tolerance, default is '1.5'.
 
--tide_progress_indicator  Tide progress indicator frequency, default is '1000'.
-
 -tide_use_flanking        Tide use flanking peaks.
                           1: true, 0: false, default is '0'.
 
@@ -718,10 +712,7 @@ The following parameters allow controlling specific identification algorithms sp
 
 -tide_mz_bin_offset       Tide mz bin offset, default is '0.0'.
 
--tide_concat              Tide concatenate target and decoy results.
-                          1: true, 0: false, default is '0'.
-
--tide_store_spectra       Tide file name in with to store the binary spectra, default is null, i.e., not set.
+-tide_max_psms            Tide maximum number of spectrum matches spectrum, default is '10'.
 
 -tide_export_text         Tide export text file.
                           1: true, 0: false, default is '1'.
@@ -738,8 +729,16 @@ The following parameters allow controlling specific identification algorithms sp
 -tide_export_pin          Tide export Percolator input file.
                           1: true, 0: false, default is '0'.
 
--tide_remove_temp         Tide remove temp folders when the search is done.
-                          1: true, 0: false, default is '1'.
+-tide_output_folder       Tide output folder (relative to the Tide working folder), default is 'crux-output'.
+
+-tide_verbosity           Tide progress display verbosity (0|10|20|30|40|50|60), default is '30'.
+
+-tide_progress_indicator  Tide progress indicator frequency, default is '1000'.
+
+-tide_concat              Tide concatenate target and decoy results.
+                          1: true, 0: false, default is '0'.
+
+-tide_store_spectra       Tide file name in with to store the binary spectra, default is null, i.e., not set.
 ```
 
 ## Andromeda advanced parameters ##
