@@ -36,11 +36,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 ```
 -reference                 The reference of the project.
 
--fasta_file                The complete path to the FASTA file.
-
--sample                    Specifies the sample name.
-
--replicate                 The replicate number.
+-fasta_file (*)            The complete path to the FASTA file.
 
 -identification_files      Identification files (X!Tandem .t.xml, mzIdentML .mzid, MS Amanda .cvs, 
                            OMSSAgo .omx, Mascot .dat files, Tide .txt, Comet .pep.xml or .zip) 
