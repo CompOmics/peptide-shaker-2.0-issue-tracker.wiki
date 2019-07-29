@@ -127,9 +127,13 @@ The following parameters allow controlling the identification workflow in detail
 ## Spectrum Annotation ##
 
 ```
--annotation_level         The intensity percentile to consider for annotation.
-                          e.g. 0.75 means that the 25% most intense peaks will be annotated.
+-annotation_level         The intensity threshold to consider for annotation.
+                          e.g. using percentiles, 0.75 means that the 25% most intense peaks will be annotated.
                           Default is 0.75.
+                          
+-annotation_level_type    The type of the intensity threshold.
+                          percentile: Percentile of the intensities, snp: Signal to noise probability.
+                          Default is percentile.
 
 -annotation_mz_tolerance  The m/z tolerance to annotate peaks, default is equal to the search settings MS2 tolerance.
 
