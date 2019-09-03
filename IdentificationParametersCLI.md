@@ -357,7 +357,7 @@ The following parameters allow controlling specific identification algorithms sp
 ## MyriMatch advanced parameters ##
 
 ```
--myrimatch_min_pep_length MyriMatch minumum peptide length, default is '6'.
+-myrimatch_min_pep_length MyriMatch minumum peptide length, default is '8'.
 
 -myrimatch_max_pep_length MyriMatch maximum peptide length, default is '30'.
 
@@ -408,6 +408,9 @@ The following parameters allow controlling specific identification algorithms sp
 -ms_amanda_decoy          MS Amanda generate decoys option.
                           0: false, 1: true, default is '0'.
 
+-ms_amanda_decoy_ranking  MS Amanda decoys ranking options, 0: shared rank, 1: rank target and decoy 
+                          separately, default is '1'.
+
 -ms_amanda_instrument     MS Amanda instrument id option. Available enzymes are listed in the GUI. 
                           (Note: case sensitive.).
 
@@ -440,8 +443,9 @@ The following parameters allow controlling specific identification algorithms sp
                           MS Amanda maximum number identical modification specific losses per peptide (0-5). 
                           default is '2'
                           
--ms_amanda_min_pep_length MS Amanda minimum peptide length. 
-                          default is '6'
+-ms_amanda_min_pep_length MS Amanda minimum peptide length. Default is '8'.
+
+-ms_amanda_max_pep_length MS Amanda maximum peptide length. Default is '30'.
                           
 -ms_amanda_loaded_proteins
                           MS Amanda maximum number of proteins loaded into memory (1000-500000). 
@@ -638,6 +642,10 @@ The following parameters allow controlling specific identification algorithms sp
 
 -comet_max_prec_mass      Comet maximum precursor mass, default is '10000.0'.
 
+-comet_min_pep_length     Comet minimum peptide length, default is '8'.
+
+-comet_max_pep_length     Comet maximum peptide length, default is '30'.
+
 -comet_max_frag_charge    Comet maximum fragment charge [1-5], default is '3'.
 
 -comet_remove_meth        Comet remove methionine.
@@ -782,7 +790,7 @@ The following parameters allow controlling specific identification algorithms sp
 
 -andromeda_min_pep_length Andromeda minimum peptide length when using no enzyme, default is '8'.
 
--andromeda_max_pep_length Andromeda maximum peptide length when using no enzyme, default is '25'.
+-andromeda_max_pep_length Andromeda maximum peptide length when using no enzyme, default is '30'.
 
 -andromeda_equal_il       Andromeda whether I and L should be considered indistinguishable.
                           1: true, 0: false, default is '0'.
