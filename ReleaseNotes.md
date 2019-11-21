@@ -22,7 +22,7 @@
 * FEATURE IMPROVEMENT: Enabled launching of several instances on one computer.
 * FEATURE IMPROVEMENT: Decreased file sizes when storing PS projects.
 * FEATURE IMPROVEMENT: Increased GUI performance.
-* FEATURE IMPROVEMENT: Sped up and reduced the memory load when parsing of several search engine file formats.
+* FEATURE IMPROVEMENT: Sped up and reduced the memory load when parsing several of the search engine file formats.
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
 * FEATURE IMPROVEMENT: Updated the validation icons and added a new icon for "Not Validated".
 * FEATURE IMPROVEMENT: Refactored the command lines.
