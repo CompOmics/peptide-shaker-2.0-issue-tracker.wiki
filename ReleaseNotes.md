@@ -39,6 +39,7 @@
 
 **Changes in Reporter 0.8.0-beta (November 22. 2019):**
 
+* FEATURE IMPROVEMENT: Moved the code to Java 8.
 * LIBRARY UPDATE: Updated PeptideShaker to version 2.0.0-beta.
 * LIBRARY UPDATE: Updated utilities to version 5.0.0-beta.
 * LIBRARY UPDATE: Updated apache.poi to version 4.1.1.
