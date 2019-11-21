@@ -10,7 +10,7 @@
 * FEATURE IMPROVEMENT: Added support for the X! Tandem parameter "spectrum, parent monoisotopic mass isotope error", previously hard coded to "yes".
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
 * FEATURE IMPROVEMENT: Updated Ensembl to version 98 and Ensembl Genomes to version 45.
-* FEATURE IMPROVEMENT: Refactored command lines.
+* FEATURE IMPROVEMENT: Refactored the command lines.
 * FEATURE IMPROVEMENT: Moved the code to Java 8.
 * LIBRARY UPDATE: Updated utilities to version 5.0.0-beta.
 
