@@ -9,6 +9,7 @@
 * FEATURE IMPROVEMENT: Updated MS Amanda to version 2.0.0.11219.
 * FEATURE IMPROVEMENT: Added support for the X! Tandem parameter "spectrum, parent monoisotopic mass isotope error", previously hard coded to "yes".
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
+* FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
 * FEATURE IMPROVEMENT: Updated Ensembl to version 98 and Ensembl Genomes to version 45.
 * FEATURE IMPROVEMENT: Refactored the command lines.
 * FEATURE IMPROVEMENT: Moved the code to Java 8.
@@ -26,6 +27,7 @@
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
 * FEATURE IMPROVEMENT: Added support for loading IdentiPy pep.xml files.
 * FEATURE IMPROVEMENT: Added support for loading Morpheus mzIdentML files files.
+* FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
 * FEATURE IMPROVEMENT: Updated the validation icons and added a new icon for "Not Validated".
 * FEATURE IMPROVEMENT: Refactored the command lines.
 * FEATURE IMPROVEMENT: Enabled partial projects processing (i.e. PSMs or peptide and PSMs only).
@@ -41,6 +43,7 @@
 
 **Changes in Reporter 0.8.0-beta (November 22. 2019):**
 
+* FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
 * FEATURE IMPROVEMENT: Moved the code to Java 8.
 * LIBRARY UPDATE: Updated PeptideShaker to version 2.0.0-beta.
 * LIBRARY UPDATE: Updated utilities to version 5.0.0-beta.
