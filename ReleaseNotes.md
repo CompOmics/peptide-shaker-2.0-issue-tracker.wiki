@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.0.0-beta (November 22. 2019):**
 
-* FEATURE IMPROVEMENT: Updated MS-GF+ to version 2019.06.20.
+* FEATURE IMPROVEMENT: Updated MS-GF+ to version 2019.07.03.
 * FEATURE IMPROVEMENT: Updated Comet to version 2019.01 rev. 3.
 * FEATURE IMPROVEMENT: Updated MS Amanda to version 2.0.0.11219.
 * FEATURE IMPROVEMENT: Added support for the X! Tandem parameter "spectrum, parent monoisotopic mass isotope error", previously hard coded to "yes".
