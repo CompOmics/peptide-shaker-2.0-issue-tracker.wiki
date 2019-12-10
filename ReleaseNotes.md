@@ -2,11 +2,11 @@
 
 ---
 
-**Changes in SearchGUI 4.0.0-beta (December 9. 2019):**
+**Changes in SearchGUI 4.0.0-beta (December 10. 2019):**
 
 * FEATURE IMPROVEMENT: Updated MS-GF+ to version 2019.07.03.
 * FEATURE IMPROVEMENT: Updated Comet to version 2019.01 rev. 3.
-* FEATURE IMPROVEMENT: Updated MS Amanda to version 2.0.0.11219.
+* FEATURE IMPROVEMENT: Updated MS Amanda to version 2.0.0.14665.
 * FEATURE IMPROVEMENT: Added support for the X! Tandem parameter "spectrum, parent monoisotopic mass isotope error", previously hard coded to "yes".
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
 * FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
@@ -17,7 +17,7 @@
 
 ----
 
-**Changes in PeptideShaker 2.0.0-beta (December 9. 2019):**
+**Changes in PeptideShaker 2.0.0-beta (December 10. 2019):**
 
 * FEATURE IMPROVEMENT: New faster and more memory efficient database backend.
 * FEATURE IMPROVEMENT: Enabled launching of several instances on one computer.
@@ -41,7 +41,7 @@
 
 ----
 
-**Changes in Reporter 0.8.0-beta (December 9. 2019):**
+**Changes in Reporter 0.8.0-beta (December 10. 2019):**
 
 * FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
 * FEATURE IMPROVEMENT: Moved the code to Java 8.
