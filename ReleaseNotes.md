@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in SearchGUI 4.0.0-beta (December 10. 2019):**
+**Changes in SearchGUI 4.0.0-beta (January 17. 2019):**
 
 * FEATURE IMPROVEMENT: Updated MS-GF+ to version 2020.01.15.
 * FEATURE IMPROVEMENT: Updated Comet to version 2019.01 rev. 4.
@@ -17,7 +17,7 @@
 
 ----
 
-**Changes in PeptideShaker 2.0.0-beta (December 21. 2019):**
+**Changes in PeptideShaker 2.0.0-beta (January 17. 2019):**
 
 * FEATURE IMPROVEMENT: New faster and more memory efficient database backend.
 * FEATURE IMPROVEMENT: Enabled launching of several instances on one computer.
@@ -41,7 +41,7 @@
 
 ----
 
-**Changes in Reporter 0.8.0-beta (December 10. 2019):**
+**Changes in Reporter 0.8.0-beta (January 17. 2019):**
 
 * FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
 * FEATURE IMPROVEMENT: Moved the code to Java 8.
