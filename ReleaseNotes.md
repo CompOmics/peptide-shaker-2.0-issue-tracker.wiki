@@ -9,6 +9,7 @@
 * FEATURE IMPROVEMENT: Updated MS Amanda to version 2.0.0.14665.
 * FEATURE IMPROVEMENT: Added support for the X! Tandem parameter "spectrum, parent monoisotopic mass isotope error", previously hard coded to "yes".
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
+* FEATURE IMPROVEMENT: Search and de novo engines results are now gzipped upon completion.
 * FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
 * FEATURE IMPROVEMENT: Updated Ensembl to version 98 and Ensembl Genomes to version 45.
 * FEATURE IMPROVEMENT: Refactored the command lines.
@@ -23,7 +24,8 @@
 * FEATURE IMPROVEMENT: Enabled launching of several instances on one computer.
 * FEATURE IMPROVEMENT: Decreased file sizes when storing PS projects.
 * FEATURE IMPROVEMENT: Increased GUI performance.
-* FEATURE IMPROVEMENT: Sped up and reduced the memory load when parsing several of the search engine file formats.
+* FEATURE IMPROVEMENT: Sped up and reduced the memory load when parsing several of the search and de novo engine file formats.
+* FEATURE IMPROVEMENT: Added support for gzipped search and de novo result files.
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
 * FEATURE IMPROVEMENT: Added support for loading IdentiPy pep.xml files.
 * FEATURE IMPROVEMENT: Added support for loading Morpheus mzIdentML files files.
