@@ -18,7 +18,7 @@
 
 ----
 
-**Changes in PeptideShaker 2.0.0-beta (January 23. 2020):**
+**Changes in PeptideShaker 2.0.0-beta (February 24. 2020):**
 
 * FEATURE IMPROVEMENT: New faster and more memory efficient database backend.
 * FEATURE IMPROVEMENT: Enabled launching of several instances on one computer.
