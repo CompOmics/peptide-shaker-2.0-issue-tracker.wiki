@@ -15,7 +15,7 @@
 * FEATURE IMPROVEMENT: Search and de novo engines results are now gzipped upon completion.
 * FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
 * FEATURE IMPROVEMENT: Added support for the X! Tandem parameter "spectrum, parent monoisotopic mass isotope error", previously hard coded to "yes".
-* FEATURE IMPROVEMENT: Updated Ensembl to version 98 and Ensembl Genomes to version 45.
+* FEATURE IMPROVEMENT: Updated Ensembl to version 101 and Ensembl Genomes to version 48.
 * FEATURE IMPROVEMENT: Refactored the command lines.
 * FEATURE IMPROVEMENT: Moved the code to Java 14.
 * FEATURE IMPROVEMENT: The time stamp is now also included in the PeptideShaker output file name (if selected in the advanced settings).
@@ -45,6 +45,7 @@
 * FEATURE IMPROVEMENT: Moved the FASTA file out of the search parameters.
 * FEATURE IMPROVEMENT: Added support for loading IdentiPy pep.xml files.
 * FEATURE IMPROVEMENT: Added support for TMTpro (i.e. TMT 16-plex).
+* FEATURE IMPROVEMENT: Updated Ensembl to version 101 and Ensembl Genomes to version 48.
 * FEATURE IMPROVEMENT: Updated the validation icons and added a new icon for "Not Validated".
 * FEATURE IMPROVEMENT: Refactored the command lines.
 * FEATURE IMPROVEMENT: Enabled partial projects processing (i.e. PSMs or peptide and PSMs only).
