@@ -13,7 +13,7 @@ There are six main sections to this page:
   * [E) PathSettingsCLI](#e---pathsettingscli) - set the paths to use
   * [F) General](#f---general) - general command line help
 
-Note that ReportCLI, FollowUpCLI, MzidCLI and PathSettingsCLI options can also be appended to PeptideShakerCLI command lines.
+Note that ReportCLI, FollowUpCLI, MzidCLI and PathSettingsCLI options can also be appended directly to PeptideShakerCLI command lines.
 
 All command line options have the same overall structure and only differ in the features and parameters available.
 
@@ -34,18 +34,15 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 **Mandatory parameters**
 
 ```
--reference                 The reference of the project.
+-reference                 The reference for the project.
 
 -fasta_file (*)            The complete path to the FASTA file.
 
--identification_files      Identification files (X!Tandem .t.xml, mzIdentML .mzid, MS Amanda .cvs, 
-                           OMSSAgo .omx, Mascot .dat files, Tide .txt, Comet .pep.xml or .zip) 
-                           in a comma separated list, as compressed zip file, or an entire folder.
-                           Example: "c:\file1.omx, c:\file1.dat, c:\file1.t.xml".
+-identification_files      Identification files in a comma separated list, as compressed zip file, 
+                           or an entire folder. Example: "c:\file1.omx, c:\file1.mzid, c:\file1.t.xml".
 
--spectrum_files (*)        The spectrum files (mgf format) in a comma
-                           separated list or an entire folder.
-                           Example: "c:\file1.mgf, c:\file2.mgf".
+-spectrum_files (*)        The spectrum files (mgf or mzML format) in a comma separated list or an 
+                           entire folder. Example: "c:\file1.mgf, c:\file2.mzml".
 
 -id_params (*)             The identification parameters file (.par). 
                            Generated using the GUI or via IdentificationParametersCLI.
@@ -59,10 +56,12 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 
 ```
 -out                       PeptideShaker output file (.cpsx). If the file already exists 
-                           it will be silently overwritten.
-                           Example: "c:\ps_output.cpsx".
+                           it will be silently overwritten. Example: "c:\ps_output.cpsx".
 
 -zip                       Exports the entire project as a zip file in the file specified.
+
+-output_mgf                When using zipped output, exports mgf file(s) out of the zip file 
+                           into the same folder in addition. 0: no, 1: yes, default is '0'.
 ```
 
 **Optional processing parameters**
@@ -102,7 +101,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
 **Mandatory parameters**
 
 ```
--in                        PeptideShaker project (.cpsx file)
+-in                        PeptideShaker project (.psdb or zip file)
 
 -out_reports               Output folder for report files. (Existing files will be overwritten.)
 ```
@@ -124,8 +123,6 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
                            10: Default Protein Report with non-validated matches, 
                            11: Extended PSM Report, 
                            12-n: Your own custom reports.
-
-
 
 -report_prefix             Prefix added to the report file name.
 
@@ -174,7 +171,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
 **Mandatory parameters**
 
 ```
--in                        PeptideShaker project (.cpsx file)
+-in                        PeptideShaker project (.psdb or zip file)
 ```
 
 **Optional recalibration parameters**
@@ -297,12 +294,9 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 **Mandatory parameters**
 
 ```
--in                        PeptideShaker project (.cpsx file)
+-in                        PeptideShaker project (.psdb or zip file)
 
 -output_file               Output file.
-
--gzip                      Indicates whether the mzIdentML file should be compressed.
-                           0: no, 1: yes, default is 0
 
 -contact_first_name        Contact first name.
 
@@ -322,6 +316,9 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 **Optional parameters:**
 
 ```
+-gzip                      Indicates whether the mzIdentML file should be compressed.
+                           0: no, 1: yes, default is 0.
+
 -contact_url               Contact URL.
 
 -organization_url          Organization URL.   
