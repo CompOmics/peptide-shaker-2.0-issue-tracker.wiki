@@ -128,7 +128,8 @@ The following parameters allow controlling the identification workflow in detail
                           percentile: Percentile of the intensities, snp: Signal to noise probability.
                           Default is percentile.
 
--annotation_mz_tolerance  The m/z tolerance to annotate peaks, default is equal to the search settings MS2 tolerance.
+-annotation_mz_tolerance  The m/z tolerance to annotate peaks. 
+                          Default: equal to the search settings MS2 tolerance.
 
 -annotation_high_resolution    
                           If true the most accurate peak will be selected within the m/z tolerance.
@@ -169,18 +170,20 @@ The following parameters allow controlling the identification workflow in detail
                           The maximal peptide length to consider when importing identification files, default is 30.
 
 -import_missed_cleavages_min
-                          The minimal number of missed cleavages to consider when importing identification files, default is no filter.
+                          The minimal number of missed cleavages to consider when importing identification files, 
+                          default is no filter.
 
 -import_missed_cleavages_max
-                          The maximal number of missed cleavages to consider when importing identification files, default is no filter.
+                          The maximal number of missed cleavages to consider when importing identification files, 
+                          default is no filter.
 
--import_precursor_mz      The maximal precursor precursor deviation to allow when importing identification files, the precursor tolerance by default.
+-import_precursor_mz      The maximal precursor precursor deviation to allow when importing identification files, 
+                          the precursor tolerance by default.
 
 -import_precursor_mz_ppm  Maximal precursor ion deviation unit: ppm (1) or Da (0), default is '1'.
 
 -exclude_unknown_ptms     If true peptides presenting unrecognized PTMs will be excluded.
                           1: true, 0: false, default is '1'.
-
 ```
 
 ## PTM Localization ##
@@ -430,22 +433,22 @@ The following parameters allow controlling specific identification algorithms sp
                           MS Amanda perform deisotoping. 
                           0: false, 1: true, default is '1'.
 
--ms_amanda_max_mod        MS Amanda maximum number of occurrences of a specific modification on a peptide (0-10). 
-                          default is '3'
+-ms_amanda_max_mod        MS Amanda maximum number of occurrences of a specific modification on 
+                          a peptide (0-10), default is '3'.
                           
 -ms_amanda_max_var_mod.   MS Amanda maximum number of variable modifications per peptide (0-10). 
                           default is '4'
                           
--ms_amanda_max_mod_sites  MS Amanda maximum number of potential modification sites per modification per peptide (0-20). 
-                          default is '6'
+-ms_amanda_max_mod_sites  MS Amanda maximum number of potential modification sites per modification 
+                          per peptide (0-20), default is '6'.
                           
 -ms_amanda_max_neutraul_losses
-                          MS Amanda maximum number of water and ammonia losses per peptide (0-5). 
-                          default is '1'
+                          MS Amanda maximum number of water and ammonia losses per peptide (0-5), 
+                          default is '1'.
                           
 -ms_amanda_max_neutral_losses_mod
-                          MS Amanda maximum number identical modification specific losses per peptide (0-5). 
-                          default is '2'
+                          MS Amanda maximum number identical modification specific losses per 
+                          peptide (0-5), default is '2'.
                           
 -ms_amanda_min_pep_length MS Amanda minimum peptide length. Default is '8'.
 
@@ -518,7 +521,8 @@ The following parameters allow controlling specific identification algorithms sp
 
 -omssa_min_peaks          OMSSA minimum number of peaks, integer, default is '4'.
 
--omssa_remove_prec        OMSSA eliminate charge reduced precursors in spectra option, 1: true, 0: false, default is '0'.
+-omssa_remove_prec        OMSSA eliminate charge reduced precursors in spectra option, 
+                          1: true, 0: false, default is '0'.
 
 -omssa_estimate_charge    OMSSA estimate precursor charge option.
                           1: Use range, 0: Believe input file, default is '1'.
@@ -615,9 +619,12 @@ The following parameters allow controlling specific identification algorithms sp
 
 -comet_min_peak_int       Comet min peak intensity, default is '0.0'.
 
--comet_remove_prec        Comet remove precursor peaks.
-                          0: off, 1: all peaks around the precursor m/z, 2: all charge reduced precursor peaks, 3: precursor phosphate neutral loss peaks.
-                          default is '0'..
+-comet_remove_prec        Comet remove precursor peaks:
+                          0: off, 
+                          1: all peaks around the precursor m/z, 
+                          2: all charge reduced precursor peaks, 
+                          3: precursor phosphate neutral loss peaks.
+                          Default is '0'.
 
 -comet_remove_prec_tol    Comet remove precursor tolerance, default is '1.5'.
 
@@ -827,7 +834,8 @@ The following parameters allow controlling specific identification algorithms sp
 -meta_morpheus_max_mods_for_peptide
                           MetaMorpheus maximum modifications per peptide, default is '2'.
 
--meta_morpheus_meth       MetaMorpheus initiator methionine behavior, Undefined, Retain, Cleave or Variable, default is 'Variable'.
+-meta_morpheus_meth       MetaMorpheus initiator methionine behavior: 
+                          Undefined, Retain, Cleave or Variable, default is 'Variable'.
 
 -meta_morpheus_score_cutoff
                           MetaMorpheus score cutoff, default is '5.0'.
