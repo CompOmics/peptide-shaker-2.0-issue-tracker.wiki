@@ -28,6 +28,7 @@ Note that most of the advanced settings and algorithm specific parameters listed
     * [Comet advanced parameters](#comet-advanced-parameters)
     * [Tide advanced parameters](#tide-advanced-parameters)
     * [Andromeda advanced parameters](#andromeda-advanced-parameters)
+    * [MetaMorpheus advanced parameters](#metamorpheus-advanced-parameters)
     * [PepNovo advanced parameters](#pepnovo-advanced-parameters)
     * [DirecTag advanced parameters](#directag-advanced-parameters)
     * [pNovo advanced parameters](#pnovo-advanced-parameters)
@@ -54,11 +55,6 @@ java -cp PeptideShaker-X.Y.Z.jar
 eu.isas.peptideshaker.cmd.IdentificationParametersCLI [parameters]
 ```
 
-```java
-java -cp DeNovoGUI-X.Y.Z.jar 
-com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
-```
-
 ## General parameters ##
 
 ```
@@ -67,8 +63,8 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -id_params                An identification parameters file to modify (optional).
 
 -mods                     Lists the available modifications.
-                          "Name (Description)" is given for every modification.
-                          Use the name for the setting of parameters.
+
+-enzymes                  Lists the available enzymes.
 ```
 
 ## Spectrum matching parameters ##
@@ -76,20 +72,16 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 ```
 -prec_tol                 Precursor ion mass tolerance, default is '10'.
 
--prec_ppm                 Precursor ion tolerance unit: ppm (1) or Da (0), default is '1'. 
-                          (NB: Not supported for DeNovoGUI as here only Dalton is used.)
+-prec_ppm                 Precursor ion tolerance unit: ppm (1) or Da (0), default is '1'.
 
 -frag_tol                 Fragment ion mass tolerance, default is '0.5'.
 
--frag_ppm                 Fragment ion tolerance unit: ppm (1) or Da (0), default is '0'. 
-                          (NB: Not supported for DeNovoGUI as here only Dalton is used.)
+-frag_ppm                 Fragment ion tolerance unit: ppm (1) or Da (0), default is '1'.
 
 -digestion                The type of digestion to consider: 
                           0: Enzyme, 1: Unspecific or 2: Whole Protein. Default is 0.
 
--enzyme                   Enzyme, default is 'Trypsin'. 
-                          Available enzymes are listed in the GUI.
-                          Note: case sensitive.
+-enzyme                   Enzyme, default is 'Trypsin'. Note: case sensitive.
 
 -specificity              Specificity of the enzyme: 
                           0: Specific, 1: Semi-Specific, 2: N-term Specific or 3: C-term Specific
@@ -97,7 +89,8 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
                           every enzyme in the same order as comma separated list with quotes, e.g. "0, 1"
 
 -mc                       Number of allowed missed cleavages, default is '2'.
-                          If more than one enzyme was used, please provide the missed cleavages for every enzyme in the same order as comma separated list with quotes, e.g. "2, 1".
+                          If more than one enzyme was used, please provide the missed cleavages for every 
+                          enzyme in the same order as comma separated list with quotes, e.g. "2, 1".
 
 -fixed_mods               Fixed modifications as comma separated list,
                           e.g., "Oxidation of M, Phosphorylation of S"
@@ -153,6 +146,17 @@ The following parameters allow controlling the identification workflow in detail
 
 -sequence_matching_x      The maximal share of Xs in a sequence, 0.25 means 25% of Xs, default is 0.25.
 
+-sequence_matching_enzymatic_tags
+                          Tags should only be mapped to enzymatic peptides. 1: true, 0: false. Default is 0.
+
+-sequence_matching_max_ptms_per_tag
+                          The maximum number of PTMs per peptide when mapping tags, default is 3.
+
+-sequence_matching_min_amino_acid_score
+                          The minimum amino acid score when mapping tags, default is 30.
+
+-sequence_matching_min_tag_length
+                          The minimum tag length when mapping tags, default is 3.
 ```
 
 ## Import Filters ##
@@ -658,6 +662,10 @@ The following parameters allow controlling specific identification algorithms sp
                           Comet theoretical_fragment_ions option, default is '1'.
 
 -comet_frag_bin_offset    Comet fragment bin offset, default is '0.0'.
+
+-comet_num_matches        Comet maximum number of spectrum matches, default is '10'.
+
+-comet_output             Comet output type, PepXML, SQT, TXT, Percolator or mzIdentML, default is 'PepXML'.
 ```
 
 ## Tide advanced parameters ##
@@ -796,6 +804,112 @@ The following parameters allow controlling specific identification algorithms sp
                           1: true, 0: false, default is '0'.
 
 -andromeda_max_psms       Andromeda maximum number of spectrum matches spectrum, default is '10'.
+```
+
+## MetaMorpheus advanced parameters ##
+
+```
+-meta_morpheus_min_pep_length
+                          MetaMorpheus minimum peptide length, default is '8'.
+
+-meta_morpheus_max_pep_length
+                          MetaMorpheus maximum peptide length, default is '30'.
+
+-meta_morpheus_search_type
+                          MetaMorpheus search type, Classic, Modern or NonSpecific, default is 'Classic'.
+
+-meta_morpheus_num_partitions
+                          MetaMorpheus number of partitions when indexing, default is '1'.
+
+-meta_morpheus_dissociation_type
+                          MetaMorpheus dissociation type, HCD, CID, ECD or ETD, default is 'HCD'.
+
+-meta_morpheus_max_mods_for_peptide
+                          MetaMorpheus maximum modifications per peptide, default is '2'.
+
+-meta_morpheus_meth       MetaMorpheus initiator methionine behavior, Undefined, Retain, Cleave or Variable, default is 'Variable'.
+
+-meta_morpheus_score_cutoff
+                          MetaMorpheus score cutoff, default is '5.0'.
+
+-meta_morpheus_use_delta_score
+                          MetaMorpheus use delta score, 1: true, 0: false, default is '0'.
+
+-meta_morpheus_frag_term  MetaMorpheus fragmentation terminus, Both, N or C, default is 'Both'.
+
+-meta_morpheus_max_frag_size
+                          MetaMorpheus maximum fragmentation size, default is '30000'.
+
+-meta_morpheus_mass_diff_acceptor_type
+                          MetaMorpheus mass difference acceptor type, Exact, OneMM, TwoMM, ThreeMM, 
+                          PlusOrMinusThreeMM, ModOpen or Open, default is 'OneMM'.
+
+-meta_morpheus_write_mzid MetaMorpheus write mzid, 1: true, 0: false, default is '1'.
+
+-meta_morpheus_write_pepxml
+                          MetaMorpheus write pepxml, 1: true, 0: false, default is '0'.
+
+-meta_morpheus_use_provided_prec
+                          MetaMorpheus use provided precursor info, 1: true, 0: false, default is '1'.
+
+-meta_morpheus_do_prec_deconv
+                          MetaMorpheus do precursor deconvolution, 1: true, 0: false, default is '1'.
+
+-meta_morpheus_deconv_int_ratio
+                          MetaMorpheus deconvolution intensity ratio, default is '3.0'.
+
+-meta_morpheus_deconv_mass_tol
+                          MetaMorpheus deoconvolution mass tolerance, default is '4.0'.
+
+-meta_morpheus_deconv_mass_tol_type
+                          MetaMorpheus deoconvolution mass tolerance type, PPM or Absolute, default is 'PPM'.
+
+-meta_morpheus_trim_ms1   MetaMorpheus trim MS1 peaks, 1: true, 0: false, default is '0'.
+
+-meta_morpheus_trim_msms  MetaMorpheus trim MSMS peaks, 1: true, 0: false, default is '1'.
+
+-meta_morpheus_num_peaks_per_window
+                          MetaMorpheus number of peaks per window, default is '200'.
+
+-meta_morpheus_min_allowed_int_ratio_to_base_peak
+                          MetaMorpheus minium allowed intensity ratio to base peak, default is '0.01'.
+
+-meta_morpheus_window_with_thompson
+                          MetaMorpheus window width in Thompson.
+
+-meta_morpheus_num_windows
+                          MetaMorpheus number of windows.
+
+-meta_morpheus_norm_across_all_windows
+                          MetaMorpheus normalize peaks across all windows, 1: true, 0: false, default is '0'.
+
+-meta_morpheus_mod_peptides_are_different
+                          MetaMorpheus modified peptides are different, 1: true, 0: false, default is '0'.
+
+-meta_morpheus_no_one_hit_wonders
+                          MetaMorpheus exclude one hit wonders, 1: true, 0: false, default is '0'.
+
+-meta_morpheus_search_target
+                          MetaMorpheus search target sequences, 1: true, 0: false, default is '1'.
+
+-meta_morpheus_decoy_type MetaMorpheus decoy type, None, Reverse or Slide, default is 'None'.
+
+-meta_morpheus_max_mod_isoforms
+                          MetaMorpheus maximum modified isoforms, default is '1024'.
+
+-meta_morpheus_min_variant_depth
+                          MetaMorpheus minimum variant depth, default is '1'.
+
+-meta_morpheus_max_hetrozygous_var
+                          MetaMorpheus maximum hetrozygous variants, default is '4'.
+
+-meta_morpheus_gptm       MetaMorpheus run G-PTM, 1: true, 0: false, default is '0'.
+
+-meta_morpheus_gptm_categories
+                          MetaMorpheus G-PTM categories to include in the G-PTM search:
+                          Common, Common_Biological, Common_Artifact, Metal, Glyco,
+                          Less_Common, Labeling, Nucleotide_Substitution_One, 
+                          Nucleotide_Substitution_TwoPlus, Other.
 ```
 
 ## PepNovo advanced parameters ##
